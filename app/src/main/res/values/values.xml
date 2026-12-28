@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">心聲成曲</string>
+    <color name="coral">#E95439</color>
+    <color name="paper">#FAF8F3</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#BA3928</item>
+        <item name="android:colorControlActivated">#C9432E</item>
+        <item name="android:textColorPrimary">#182D41</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+    </style>
+</resources>
